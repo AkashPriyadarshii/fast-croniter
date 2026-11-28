@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://fast-croniter-site.vercel.app"><img src="https://img.shields.io/badge/docs-website-blue?style=flat-square&logo=vercel" alt="Documentation Website"></a>
-  <a href="https://github.com/AkashPriyadarshii/fast-croniter/actions/workflows/CI.yml"><img src="https://img.shields.io/github/actions/workflow/status/AkashPriyadarshii/fast-croniter/CI.yml?branch=master&style=flat-square&label=CI" alt="CI Status"></a>
-  <a href="https://pypi.org/project/fast-croniter/"><img src="https://img.shields.io/pypi/v/fast-croniter?style=flat-square&color=blue&logo=pypi&logoColor=white" alt="PyPI Version"></a>
-  <a href="https://pypi.org/project/fast-croniter/"><img src="https://img.shields.io/badge/python-3.8+-blue?style=flat-square&logo=python&logoColor=white" alt="Python Versions"></a>
-  <a href="https://github.com/AkashPriyadarshii/fast-croniter/releases/latest"><img src="https://img.shields.io/github/v/release/AkashPriyadarshii/fast-croniter?style=flat-square&color=blue" alt="GitHub Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-green?style=flat-square" alt="License"></a>
-  <a href="https://akashpriyadarshi.is-a.dev"><img src="https://img.shields.io/badge/author-Akash%20Priyadarshi-orange?style=flat-square" alt="Author"></a>
+  <a href="https://fast-croniter-site.vercel.app"><img src="https://img.shields.io/badge/docs-website-f97316?style=flat-square&logo=vercel&logoColor=white&labelColor=111318" alt="Documentation Website"></a>
+  <a href="https://github.com/AkashPriyadarshii/fast-croniter/actions/workflows/CI.yml"><img src="https://img.shields.io/github/actions/workflow/status/AkashPriyadarshii/fast-croniter/CI.yml?branch=master&style=flat-square&label=CI&labelColor=111318" alt="CI Status"></a>
+  <a href="https://pypi.org/project/fast-croniter/"><img src="https://img.shields.io/pypi/v/fast-croniter?style=flat-square&color=f97316&logo=pypi&logoColor=white&labelColor=111318" alt="PyPI Version"></a>
+  <a href="https://pypi.org/project/fast-croniter/"><img src="https://img.shields.io/badge/python-3.8+-f97316?style=flat-square&logo=python&logoColor=white&labelColor=111318" alt="Python Versions"></a>
+  <a href="https://github.com/AkashPriyadarshii/fast-croniter/releases/latest"><img src="https://img.shields.io/github/v/release/AkashPriyadarshii/fast-croniter?style=flat-square&color=f97316&labelColor=111318" alt="GitHub Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-a3a9b8?style=flat-square&labelColor=111318" alt="License"></a>
+  <a href="https://akashpriyadarshi.is-a.dev"><img src="https://img.shields.io/badge/author-Akash%20Priyadarshi-f97316?style=flat-square&labelColor=111318" alt="Author"></a>
 </p>
 
 ---
@@ -18,9 +18,9 @@
 
 A high-performance, drop-in Rust replacement for Python's `croniter` library with PyO3 bindings and 100% upstream test compatibility.
 
-📖 **Documentation & Interactive Playground**: [https://fast-croniter-site.vercel.app](https://fast-croniter-site.vercel.app)
+**Documentation & Interactive Playground**: [https://fast-croniter-site.vercel.app](https://fast-croniter-site.vercel.app)
 
-fast-croniter accelerates cron iteration, timestamp resolution, and expression validation by **20x to 207x** compared to pure-Python implementations. It requires zero code changes for existing applications using `croniter`.
+fast-croniter accelerates cron iteration, timestamp resolution, and expression validation by **18x to 193x** compared to pure-Python implementations. It requires zero code changes for existing applications using `croniter`.
 
 <p align="center">
   <img src="assets/terminal-logo.svg" alt="fast-croniter Terminal Verification and Benchmark" width="100%">
