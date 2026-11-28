@@ -10,9 +10,17 @@ on:
     branches:
       - main
       - master
+    paths-ignore:
+      - '**.md'
+      - 'assets/**'
+      - 'llms.txt'
     tags:
       - '*'
   pull_request:
+    paths-ignore:
+      - '**.md'
+      - 'assets/**'
+      - 'llms.txt'
   workflow_dispatch:
 
 permissions:
